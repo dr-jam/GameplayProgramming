@@ -82,9 +82,7 @@ good supporting evidence.
 ```
 ### Competency Claim: [Name of Competency] [Level]
 
-**Name:**  
-**GitHub Username:**  
-**Competency:**  
+**GitHub Username:**   
 **Relevant Game System(s):**  
 
 #### Claim
